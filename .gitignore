@@ -22,6 +22,11 @@ build/
 # Captures d'écran des vérifications d'interface (Playwright)
 .playwright-mcp/
 
+# Vidéo de démonstration et sous-titres : publiés sur YouTube, trop lourds pour Git
+*.mov
+*.mp4
+*.srt
+
 # Éditeurs / OS
 .idea/
 .vscode/
