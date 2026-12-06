@@ -26,6 +26,7 @@ build/
 *.mov
 *.mp4
 *.srt
+Xaalis-Gateway-miniature.png
 
 # Éditeurs / OS
 .idea/
