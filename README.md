@@ -334,7 +334,18 @@ des traces : pour comparer à l'identique, `XAALIS_OTEL_ENABLED=false docker com
 
 ## Vidéo de démonstration
 
-Lien : **_à renseigner après le tournage_**.
+**▶ [Regarder la démonstration sur YouTube](https://youtu.be/3oqe8eBeIf0)** (4 min 52, sous-titrée en français).
+
+| Temps | Étape |
+|---|---|
+| 0:00 | Centre de contrôle : 5 paiements traversent la plateforme (carte en direct) |
+| 0:45 | Boutique : paiement suivi en temps réel par SSE, reçu |
+| 1:04 | Panne de Ndiaga Cash et bascule automatique vers Go Pay |
+| 1:50 | Remboursement partiel signé HMAC et idempotent |
+| 2:22 | Grand livre en partie double |
+| 2:37 | Webhooks : 8 relances, dead letter, rejeu |
+| 3:32 | Rapprochement avec écarts et règlement T+1 |
+| 4:10 | Bilan (GraphQL, grand livre) puis bonus Grafana |
 
 Le scénario imposé (SSE, panne et bascule, remboursement partiel, dead letter et rejeu,
 rapprochement avec écarts, règlement T+1) se joue dans la [console web](#console-web), ou
